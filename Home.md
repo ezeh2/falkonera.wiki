@@ -18,6 +18,10 @@
 + pg: unique identifier
 + ps: sequencer
 
+-t: name of time stamp column
+
+-a: additonal column (e.g. for user id of person importing data)
+
 -sx: SQL syntax (default: mysql)
 + sxo: Oracle
 + sxms: Microsoft SQL Server
