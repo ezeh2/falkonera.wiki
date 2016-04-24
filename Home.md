@@ -5,6 +5,8 @@
 ###options
 -h: help
 
+-f: file format (default: csv)
+
 -c: comment character (default: #)
 
 -r: record separator  (default: CR)
