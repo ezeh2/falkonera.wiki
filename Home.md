@@ -1,5 +1,5 @@
 ###Usage
-falkonera [OPTIONS]... [INPUTFILE] -d [DDL OUTPUT FILE] -m [DML OUTPUT FILE] -e [ERROR LOG FILE]
+falkonera [OPTIONS]... [INPFILE] -d [DDL OUTFILE] -m [DML OUTFILE] -e [ERROR LOG FILE]
 
 
 ###options
