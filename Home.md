@@ -15,6 +15,10 @@
 -t: table name (default: import)
 
 -sx: SQL syntax (default: mysql)
++ o: Oracle
++ ms: Microsoft SQL Server
++ my: mysql
++ ps: postgres
 
 ###options for CSV
 
