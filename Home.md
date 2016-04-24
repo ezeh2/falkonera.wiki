@@ -31,7 +31,7 @@ Line 1 is used as column names.
 ###Example 2
 *falkonera -r; -t"cities" example.csv -d example.ddl -m example.dml -e error.log*
 
-Same as first example, but this time semikolon is used as value separator and records are insrted into table "cities".
+Same as first example, but this time semikolon is used as value separator and records are inserted into table "cities".
 
 
 
