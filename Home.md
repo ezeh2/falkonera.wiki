@@ -5,8 +5,12 @@
 ###options
 -h: help
 
--f: file format (default: csv)
-+ c: CSV
+-f: file format
++ fc: CSV
++ fx: XML
++ fj: JSON
++ fxx: XLSX (open office format)
++ fxs: XLS (obsoleted MS Excel format)
 
 -t: table name (default: import)
 
