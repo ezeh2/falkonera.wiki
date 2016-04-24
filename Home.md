@@ -1,10 +1,8 @@
 ###Usage
-
 falkonera [OPTIONS]... [INPUTFILE] -d [DDL OUTPUT FILE] -m [DML OUTPUT FILE] -e [ERROR LOG FILE]
 
 
 ###options
-
 -h: help
 
 -c: comment character (default: #)
@@ -21,8 +19,7 @@ falkonera [OPTIONS]... [INPUTFILE] -d [DDL OUTPUT FILE] -m [DML OUTPUT FILE] -e 
 
 -x: SQL syntax (default: mysql)
 
-Example
-=======
+###Example
 falkonera example.csv -d example.ddl -m example.dml -e error.log
 
 reads csv-file, using names in first line as column names and generating "create table"-statements into example.ddl.
