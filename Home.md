@@ -14,11 +14,15 @@
 
 -t: table name (default: import)
 
+-p: type of primary key
++ pg: unique identifier
++ ps: sequencer
+
 -sx: SQL syntax (default: mysql)
-+ o: Oracle
-+ ms: Microsoft SQL Server
-+ my: mysql
-+ ps: postgres
++ sxo: Oracle
++ sxms: Microsoft SQL Server
++ sxmy: mysql
++ sxps: postgres
 
 ###options for CSV
 
