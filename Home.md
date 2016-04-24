@@ -10,7 +10,7 @@
 
 -t: table name (default: import)
 
--x: SQL syntax (default: mysql)
+-sx: SQL syntax (default: mysql)
 
 ###options for CSV
 
@@ -25,6 +25,12 @@
 -n: first line does NOT contain column names  (default: first line contains column names)
 
 ###options for XML
+
+-x xpath-expression to select records (e.g. //rows)
+
+###options for JSON
+
+-x xpath-expression to select records (e.g. //rows)
 
 ###Example 1
 *falkonera example.csv -d example.ddl -m example.dml -e error.log*
