@@ -1,5 +1,5 @@
 ###Usage
-falkonera [OPTIONS]... [INFILE] -d [DDL OUTFILE] -m [DML OUTFILE] -e [ERROR LOGFILE]
+*falkonera [OPTIONS]... [INFILE] -d [DDL OUTFILE] -m [DML OUTFILE] -e [ERROR LOGFILE]*
 
 
 ###options
@@ -19,13 +19,13 @@ falkonera [OPTIONS]... [INFILE] -d [DDL OUTFILE] -m [DML OUTFILE] -e [ERROR LOGF
 
 -x: SQL syntax (default: mysql)
 
-###Example
-falkonera example.csv -d example.ddl -m example.dml -e error.log
+###Example 1
+*falkonera example.csv -d example.ddl -m example.dml -e error.log*
 
-reads csv-file, using names in first line as column names and generating "create table"-statements into example.ddl.
+Reads csv-file, using names in first line as column names and generating "create table"-statements into example.ddl.
 remaining lines are transformed into insert-statements and put into example.dml
 
-
+###Example 2
 
 
 
