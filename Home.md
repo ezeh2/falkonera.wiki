@@ -1,6 +1,8 @@
 ###Synopsis
 
-converts input file in various formats (CSV, XML, JSON..) into DDL and DML statements for a relational database
+Falkonera converts input file in various formats (CSV, XML, JSON etc) into DDL and DML statements for a relational database.
+
+
 
 ###Usage
 *falkonera [OPTIONS]... [INFILE] -d [DDL OUTFILE] -m [DML OUTFILE] -e [ERROR LOGFILE]*
