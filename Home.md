@@ -22,11 +22,12 @@
 ###Example 1
 *falkonera example.csv -d example.ddl -m example.dml -e error.log*
 
-Reads csv-file, using names in first line as column names and generating "create table"-statements into example.ddl.
-remaining lines are transformed into insert-statements and put into example.dml
+Reads csv-file and generating "create table"-statements into example.ddl.
+All lines (except line 1, which contains column names) are transformed into insert-statements and put into example.dml.
+Line 1 is used as column names.
 
 ###Example 2
-
+*falkonera -r; -t"cities" example.csv -d example.ddl -m example.dml -e error.log*
 
 
 
