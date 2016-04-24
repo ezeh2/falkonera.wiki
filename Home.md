@@ -6,7 +6,7 @@
 -h: help
 
 -f: file format (default: csv)
-
++ c: CSV
 
 -t: table name (default: import)
 
