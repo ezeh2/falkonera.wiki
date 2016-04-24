@@ -7,6 +7,13 @@
 
 -f: file format (default: csv)
 
+
+-t: table name (default: import)
+
+-x: SQL syntax (default: mysql)
+
+###options for CSV
+
 -c: comment character (default: #)
 
 -r: record separator  (default: CR)
@@ -17,9 +24,7 @@
 
 -n: first line does NOT contain column names  (default: first line contains column names)
 
--t: table name (default: import)
-
--x: SQL syntax (default: mysql)
+###options for XML
 
 ###Example 1
 *falkonera example.csv -d example.ddl -m example.dml -e error.log*
