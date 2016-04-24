@@ -1,5 +1,5 @@
 ###Usage
-falkonera [OPTIONS]... [INPFILE] -d [DDL OUTFILE] -m [DML OUTFILE] -e [ERROR LOG FILE]
+falkonera [OPTIONS]... [INFILE] -d [DDL OUTFILE] -m [DML OUTFILE] -e [ERROR LOGFILE]
 
 
 ###options
